@@ -9,19 +9,25 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: gold;
+  background-color: white;
   color: black;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  position: fixed;
+  top: 0;
+  
+  width: 100%; /* Ensures it spans the full width */
+
  
   
 }
 
 .card {
-  margin-top: 20px;
+  margin-top: 100px;
   border-radius: 7px;
   padding: 30px;
   box-shadow: 0 0 20px 10px #f3f3f3;
   display: flex;
+  
   justify-content: space-between;
   gap: 20px;
   
@@ -58,7 +64,10 @@ nav {
   width: 500px;
   height: 300px;
   font-weight: bold;
+ 
 }
+
+
 
 main{
 
@@ -71,7 +80,7 @@ main{
 }
 
 footer{
-    background-color: gold;
+    background-color: #FFE4E1;
     height: 220px;
     display: flex;
     flex-direction: column;
